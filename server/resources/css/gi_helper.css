@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: #10234a url("/image/gi/sky.svg") center bottom / max(100%, 880px) 100% no-repeat;
+  color: #fff;
+  font: 16px/1.6 system-ui, "Microsoft YaHei UI", sans-serif;
+}
+.back {
+  display: inline-flex;
+  position: absolute;
+  top: clamp(20px, 4vw, 48px);
+  left: clamp(20px, 4vw, 60px);
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: inherit;
+  font-size: 15px;
+  text-decoration: none;
+}
+.back:hover, .back:focus-visible { background: #ffffff20; }
+main {
+  padding: 72px 0 max(110px, 27vh);
+  text-align: center;
+  text-shadow: 0 2px 10px #143358;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(24px, 4vh, 34px);
+  letter-spacing: .18em;
+  text-indent: .18em;
+  font-weight: 500;
+}
+h1 img {
+  display: block;
+  width: clamp(185px, 39vh, 354px);
+  max-width: 82vw;
+  height: auto;
+  margin: 0 auto -0.35em;
+  filter: drop-shadow(0 0 30px #98def655);
+}
+p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 14px 0 0;
+  color: #ffe6b1;
+  letter-spacing: .15em;
+  font-size: 15px;
+}
+p::before, p::after {
+  content: "";
+  width: 60px;
+  height: 8px;
+  background: linear-gradient(90deg, transparent, currentColor);
+  clip-path: polygon(0 45%, 88% 45%, 93% 0, 100% 50%, 93% 100%, 88% 55%, 0 55%);
+}
+p::after { transform: scaleX(-1); }
