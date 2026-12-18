@@ -1,5 +1,10 @@
 import { fileURLToPath } from 'node:url';
 import type { GamePlugin } from '@aigameassistant/sdk';
+import vision from 'aigameassistant-gi-vision' with { type: 'json' };
+
+if (vision.schemaVersion !== 1 || vision.game !== 'gi_helper' || !Array.isArray(vision.models)) {
+  throw new Error('原神画面资源清单不兼容，请检查插件和资源包版本。');
+}
 
 export const plugin: GamePlugin = {
   id: 'gi_helper',

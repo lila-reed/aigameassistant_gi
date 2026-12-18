@@ -13,6 +13,9 @@
     "build": "node scripts/build_plugin.cjs",
     "prepack": "npm run build"
   },
+  "dependencies": {
+    "aigameassistant-gi-vision": "^0.1.0"
+  },
   "peerDependencies": {
     "@aigameassistant/sdk": "^1.0.0"
   },
